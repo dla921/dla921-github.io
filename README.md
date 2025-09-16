@@ -5,4 +5,4 @@
  - Phone Number : 010-0000-0000
 
 ## Introduce
- - 안녕하십니까, 저는 Embedded Developer 임채정 입니다. 
+ - 안녕하십니까, 저는 임채정 입니다.  
